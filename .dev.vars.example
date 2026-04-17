@@ -1,0 +1,9 @@
+# Copy this file to .dev.vars for local development
+# DO NOT commit .dev.vars to git
+
+# Supabase Configuration
+SUPABASE_SERVICE_KEY=your_supabase_service_key_here
+
+# ID Card Templates are loaded locally from the /public folder
+# - /public/um_id_template.png (dark template)
+# - /public/um_id_template_2.png (light template)

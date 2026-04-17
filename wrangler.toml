@@ -1,0 +1,25 @@
+name = "um-school-middleware"
+main = "src/index.ts"
+compatibility_date = "2024-11-18"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "DB"
+database_id = "1ae12898-2dbe-4014-8f3e-21052430d811"
+
+# Environment variables (set via wrangler secret or .dev.vars)
+[vars]
+SUPABASE_URL = "https://fmewaiquzwsohujalqcf.supabase.co"
+SUPABASE_BUCKET = "um-school-storage"
+
+# Secrets (use `wrangler secret put` for these):
+# - SUPABASE_SERVICE_KEY
+
+[site]
+bucket = "./public"
+
+# KV for caching if needed
+[[kv_namespaces]]
+binding = "CACHE"
+id = "YOUR_KV_NAMESPACE_ID"
